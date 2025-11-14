@@ -91,37 +91,6 @@ public class MainActivity extends AppCompatActivity{
                             } else {
                                 drawableName = "flag_us";
                             }
-                            /*switch (data.getIntExtra("imageID", R.id.flagCa)) {
-               
-                                case R.id.flagEg:
-                                    drawableName = "flag_eg";
-                                    break;
-                                case R.id.flagFr:
-                                    drawableName = "flag_fr";
-                                    break;
-                                case R.id.flagJp:
-                                    drawableName = "flag_jp";
-                                    break;
-                                case R.id.flagKr:
-                                    drawableName = "flag_kr";
-                                    break;
-                                case R.id.flagSp:
-                                    drawableName = "flag_sp";
-                                    break;
-                                case R.id.flagTr:
-                                    drawableName = "flag_tr";
-                                    break;
-                                case R.id.flagUk:
-                                    drawableName = "flag_uk";
-                                    break;
-                                case R.id.flagUs:
-                                    drawableName = "flag_us";
-                                    break;
-
-                                default:
-                                    drawableName = "flag_fr";
-                                    break;
-                            } */
                             int resID = getResources().getIdentifier(drawableName, "drawable", getPackageName());
                             avatarImage.setImageResource(resID);
                         }

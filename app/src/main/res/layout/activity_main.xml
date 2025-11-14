@@ -103,7 +103,6 @@
         android:layout_marginEnd="114dp"
         android:layout_marginBottom="85dp"
         android:text="@string/open_in_google_maps"
-        app:iconTint="#664FA3"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
