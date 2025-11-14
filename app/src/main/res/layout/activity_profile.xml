@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#CFECF4"
+    tools:context=".ProfileActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="143dp"
+        android:layout_marginTop="130dp"
+        android:layout_marginEnd="143dp"
+        android:layout_marginBottom="582dp"
+        android:text="@string/select_a_new_avatar"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TableLayout
+        android:layout_width="385dp"
+        android:layout_height="347dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="243dp"
+        android:layout_marginEnd="7dp"
+        android:layout_marginBottom="158dp"
+        android:stretchColumns="*"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+
+            <ImageView
+                android:id="@+id/flagCa"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_ca"
+                android:onClick="setTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flagEg"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_eg"
+                android:onClick="setTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flagFr"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_fr"
+                android:onClick="setTeamIcon" />
+
+        </TableRow>
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+
+            <ImageView
+                android:id="@+id/flagJp"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_jp"
+                android:onClick="setTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flagKr"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_kr"
+                android:onClick="setTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flagSp"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_sp"
+                android:onClick="setTeamIcon" />
+
+        </TableRow>
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+
+            <ImageView
+                android:id="@+id/flagTr"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_tr"
+                android:onClick="setTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flagUk"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_uk"
+                android:onClick="setTeamIcon" />
+
+            <ImageView
+                android:id="@+id/flagUs"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/flag_us"
+                android:onClick="setTeamIcon" />
+        </TableRow>
+    </TableLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

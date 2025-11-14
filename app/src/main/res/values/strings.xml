@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Lab5</string>
+    <string name="open_in_google_maps">Open in Google Maps</string>
+    <string name="team_address">Team Address</string>
+    <string name="enter_postal_code">Enter postal code</string>
+    <string name="team_name">Team Name</string>
+    <string name="enter_team_name">Enter team name</string>
+    <string name="sports_team_manager">Sports Team Manager</string>
+    <string name="select_a_new_avatar">Select a New Avatar</string>
+</resources>
